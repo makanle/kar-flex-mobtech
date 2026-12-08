@@ -1,10 +1,10 @@
 package com.example.karflex.model
 
 class Rental (
-    var rentalId: Int,
-    var vehicleId: Int,
-    var userId: Int,
-    var duration: String,
-    var startDate: String,
-    var status: String
+    var rentalId: Int? = null,
+    var vehicleId: Int? = null,
+    var userId: Int? = null,
+    var duration: Int? = null,
+    var startDate: String? = null,
+    var status: String? = null
 )

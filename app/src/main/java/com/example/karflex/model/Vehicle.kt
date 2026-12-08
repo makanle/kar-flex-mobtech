@@ -1,12 +1,12 @@
 package com.example.karflex.model
 
 class Vehicle (
-    var id: Int,
-    var model: String,
-    var type: String,
-    var brand: String,
-    var price: Int,
-    var transmission: String,
-    var image: String,
-    var desc: String
+    var id: Int? = null,
+    var model: String? = null,
+    var type: String? = null,
+    var brand: String? = null,
+    var price: Int? = null,
+    var transmission: String? = null,
+    var image: String? = null,
+    var desc: String? = null
 )
