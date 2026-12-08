@@ -3,8 +3,8 @@ package com.example.karflex.adapter
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import androidx.core.R
 import androidx.recyclerview.widget.RecyclerView
+import com.example.karflex.R
 import com.example.karflex.model.Vehicle
 
 class VehicleAdapter : RecyclerView.Adapter<VehicleAdapter.ViewHolder>(){
@@ -21,11 +21,7 @@ class VehicleAdapter : RecyclerView.Adapter<VehicleAdapter.ViewHolder>(){
     ): ViewHolder {
         var view = LayoutInflater
             .from(parent.context)
-            .inflate(
-                R.layout.browse_list,
-                parent,
-                false
-            )
+            .inflate(R.layout.browse_list, parent, false)
         return ViewHolder(view)
     }
 
