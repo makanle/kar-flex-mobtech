@@ -8,6 +8,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:id="@+id/imgvehicle"
+        android:contentDescription="Vehicle image"
         android:minWidth="80dp"
         android:minHeight="80dp"
         android:layout_marginEnd="10dp"/>
@@ -20,7 +21,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:id="@+id/tvtitle"
+            android:id="@+id/tvTitle"
             android:text="TITLE"/>
         <TextView
             android:layout_width="match_parent"
@@ -30,12 +31,12 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:id="@+id/tvtransmission"
+            android:id="@+id/tvTransmission"
             android:text="TRANSMISSION" />
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:id="@+id/tvprice"
+            android:id="@+id/tvPrice"
             android:text="PRICE"/>
     </LinearLayout>
 

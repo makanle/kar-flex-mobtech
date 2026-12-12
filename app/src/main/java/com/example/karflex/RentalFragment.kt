@@ -1,5 +1,6 @@
 package com.example.karflex
 
+import android.app.ActivityManager
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -14,6 +15,7 @@ class RentalFragment: Fragment() {
     ): View? {
         return inflater.inflate(R.layout.rental_fragment, container, false)
     }
+
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
     }
